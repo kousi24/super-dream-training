@@ -151,6 +151,7 @@ while (current != null) {
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/kousi24/super-dream-training/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/kousi24/super-dream-training/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/kousi24/super-dream-training/tree/master/0198-house-robber) |
 | [0212-word-search-ii](https://github.com/kousi24/super-dream-training/tree/master/0212-word-search-ii) |
@@ -194,6 +195,7 @@ while (current != null) {
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/kousi24/super-dream-training/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/kousi24/super-dream-training/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/kousi24/super-dream-training/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/kousi24/super-dream-training/tree/master/0383-ransom-note) |
