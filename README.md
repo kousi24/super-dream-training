@@ -152,6 +152,7 @@ while (current != null) {
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/kousi24/super-dream-training/tree/master/0001-two-sum) |
+| [0041-first-missing-positive](https://github.com/kousi24/super-dream-training/tree/master/0041-first-missing-positive) |
 | [0074-search-a-2d-matrix](https://github.com/kousi24/super-dream-training/tree/master/0074-search-a-2d-matrix) |
 | [0169-majority-element](https://github.com/kousi24/super-dream-training/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/kousi24/super-dream-training/tree/master/0198-house-robber) |
@@ -197,6 +198,7 @@ while (current != null) {
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/kousi24/super-dream-training/tree/master/0001-two-sum) |
+| [0041-first-missing-positive](https://github.com/kousi24/super-dream-training/tree/master/0041-first-missing-positive) |
 | [0169-majority-element](https://github.com/kousi24/super-dream-training/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/kousi24/super-dream-training/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/kousi24/super-dream-training/tree/master/0383-ransom-note) |
