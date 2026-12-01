@@ -5,25 +5,23 @@ class Solution {
         int row = matrix.length;
         int col = matrix[0].length;
 
-        int start = 0;
-        int end = row * col - 1;
+        int low = 0;
+        int high = row * col - 1;
 
-        while (start <= end) {
+        while (low <= high) {
 
-            int mid = (start + end) / 2;
+            int mid = (low + high) / 2;
 
-            int num = matrix[mid / col][mid % col];
+            int value = matrix[mid / col][mid % col];
 
-            if (num == target) {
+            if (value == target) {
                 return true;
             }
-
-            else if (num < target) {
-                start = mid + 1;
+            else if (value < target) {
+                low = mid + 1;
             }
-
             else {
-                end = mid - 1;
+                high = mid - 1;
             }
         }
 
